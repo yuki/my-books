@@ -527,6 +527,8 @@ Si el usuario selecciona una categoría y ordena los productos por precio, refle
 :::
 
 
+<!-- 
+FIXME: no está bien explicado las rutas anidadas, mejorar para el curso que viene.
 # Rutas anidadas {#rutas-anidadas}
 
 Una aplicación puede tener vistas formadas por varias secciones relacionadas. Por ejemplo, una zona de administración podría incluir:
@@ -616,7 +618,10 @@ App.vue
 ```
 :::
 
-Las rutas anidadas son especialmente útiles cuando diferentes páginas comparten una estructura visual.
+Las rutas anidadas son especialmente útiles cuando diferentes páginas comparten una estructura visual. 
+
+FIXME: no está bien explicado las rutas anidadas, mejorar para el curso que viene.
+-->
 
 
 # Rutas dinámicas y nombres de ruta {#rutas-dinámicas-nombres-rutas}

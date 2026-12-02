@@ -22,6 +22,8 @@ echo [Formularios y validación]{.part}
 cat 10_formularios.md
 echo [Aplicaciones Vue en producción]{.part}
 cat 12_produccion.md
+echo [Anexo: Bootstrap y Vue.js]{.part}
+cat 80_anexo_bootstrap.md
 echo [Anexo: Antes de poner en producción]{.part}
 cat 90_anexo_antes_produccion.md
 echo [Anexo: Mise-en-place developer tools]{.part}
